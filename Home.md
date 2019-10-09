@@ -1,1 +1,1 @@
-Welcome to the mdgateway wiki!
+Welcome to the dmway wiki!
