@@ -20,7 +20,7 @@ Example of json_message :
 ```
 #### Format of the topic
 
-To publish from your shell, you can replace '+' with what you want.  
+To publish from your shell, the format of the topic must be "/dev/+/data", replacing '+' with what you want.  
 
 Example of topic : 
 ```
