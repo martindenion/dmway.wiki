@@ -2,4 +2,4 @@ Welcome to the dmway wiki!
 
 * [JSON message and topic format](JSON-message-and-topic-format)
 
-* [pubandsub](pubandsub)
+* [Pub and Sub command around dmway](Pub-and-Sub-command-around-dmway)
