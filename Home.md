@@ -1,6 +1,6 @@
 Welcome to the dmway wiki!
 
-* [dmway architecture](dmway-architecture)
+* [dmway flowchart](dmway-flowchart)
 
 * [JSON message and topic format](JSON-message-and-topic-format)
 
