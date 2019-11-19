@@ -37,5 +37,5 @@ For the moment, dmway subscribes to all topics in the following format  :
 Considering the previous format resctrictions, here is an example of mosquitto_pub command line :
 
 ```
-mosquitto_pub -h localhost -m "{\"mac\":\"1234\",\"device\":\"zolertia1234\",\"type\":\"remote\",\"temperature\":25}" -t "/dev/temperature/data"
+$ mosquitto_pub -h localhost -m "{\"mac\":\"1234\",\"device\":\"zolertia1234\",\"type\":\"remote\",\"temperature\":25}" -t "/dev/temperature/data"
 ```
