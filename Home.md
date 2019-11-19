@@ -1,5 +1,5 @@
 Welcome to the dmway wiki!
 
-* [highlevelarchi](high level archi)
+* [highlevelarchi](highlevelarchi)
 
 * [architecture](architecture)
