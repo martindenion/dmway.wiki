@@ -32,7 +32,7 @@ For the moment, dmway subscribes to all topics in the following format  :
 /dev/+/data
 ```
 
-#### mosquitto_pub
+#### Example of mosquitto_pub
 
 Considering the previous format resctrictions, here is an example of mosquitto_pub command line :
 
